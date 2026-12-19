@@ -1,0 +1,13 @@
+https://www.cancerimagingarchive.net/collection/acrin-nsclc-fdg-pet/
+https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/
+https://www.cancerimagingarchive.net/collection/4d-lung/
+https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging/
+https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0278707.s001
+https://ndownloader.figshare.com/files/50681940
+https://idc-open-metadata.s3.amazonaws.com/bigquery_export/idc_v25_clinical/acrin_nsclc_fdg_pet_A0/000000000000.parquet
+https://idc-open-metadata.s3.amazonaws.com/bigquery_export/idc_v25_clinical/acrin_nsclc_fdg_pet_I1/000000000000.parquet
+https://idc-open-metadata.s3.amazonaws.com/bigquery_export/idc_v25_clinical/acrin_nsclc_fdg_pet_T1/000000000000.parquet
+https://idc-open-metadata.s3.amazonaws.com/bigquery_export/idc_v25_clinical/acrin_nsclc_fdg_pet_Q2/000000000000.parquet
+https://api.figshare.com/v2/articles/27876522/versions/1
+https://storage.googleapis.com/idc-open-data/?max-keys=0
+https://idc-open-data-two.s3.amazonaws.com/?max-keys=0

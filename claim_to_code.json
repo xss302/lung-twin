@@ -1,0 +1,2407 @@
+{
+  "claims": [
+    {
+      "evidence": "T6",
+      "id": "E1",
+      "location": "2.3 p5",
+      "statement": "Sharp intersection from two totals and all integer tables",
+      "targets": [
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            58,
+            59
+          ],
+          "symbol": "Margins.bounds"
+        },
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            61,
+            63
+          ],
+          "symbol": "Margins.feasible"
+        },
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            111,
+            127
+          ],
+          "symbol": "catalogue"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E2",
+      "location": "2.3 p5",
+      "statement": "Subtract checked cells and restore verified joint events",
+      "targets": [
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            71,
+            77
+          ],
+          "symbol": "Margins.after"
+        },
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            154,
+            162
+          ],
+          "symbol": "LinkReview.check"
+        }
+      ]
+    },
+    {
+      "evidence": "T7",
+      "id": "E3",
+      "location": "2.4 p5 Theorem 1",
+      "statement": "Worst possible width and smaller-group selection",
+      "targets": [
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            65,
+            69
+          ],
+          "symbol": "Margins.worst"
+        },
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            164,
+            174
+          ],
+          "symbol": "LinkReview.target"
+        },
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            200,
+            227
+          ],
+          "symbol": "compare_checks"
+        }
+      ]
+    },
+    {
+      "evidence": "S3.4",
+      "id": "E4",
+      "location": "2.5 p6",
+      "statement": "Measured pairs fixed, only missing responders may add joint events",
+      "targets": [
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            41,
+            44
+          ],
+          "symbol": "Bounds.extend"
+        },
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            272,
+            288
+          ],
+          "symbol": "sensitivity"
+        }
+      ]
+    },
+    {
+      "evidence": "S3.4",
+      "id": "E5",
+      "location": "2.5 p6",
+      "statement": "Combine linkage uncertainty and missing gas measurements on the enlarged denominator",
+      "targets": [
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            272,
+            288
+          ],
+          "symbol": "sensitivity"
+        },
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            32,
+            39
+          ],
+          "symbol": "Bounds.fractions"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E6",
+      "location": "2.6 p7",
+      "statement": "Bounded absolute-error knots, smallest tie and participant exclusion",
+      "targets": [
+        {
+          "file": "code/lung_twin/courses.py",
+          "lines": [
+            73,
+            87
+          ],
+          "symbol": "shrink"
+        },
+        {
+          "file": "code/lung_twin/courses.py",
+          "lines": [
+            90,
+            98
+          ],
+          "symbol": "leave_one_out"
+        },
+        {
+          "file": "code/lung_twin/crosscheck.py",
+          "lines": [
+            130,
+            154
+          ],
+          "symbol": "solve_absolute"
+        }
+      ]
+    },
+    {
+      "evidence": "numerical_review.json",
+      "id": "E7",
+      "location": "2.6 p7",
+      "statement": "Reconstruct DLCO from independently shrunk changes in VA and KCO",
+      "targets": [
+        {
+          "file": "code/lung_twin/courses.py",
+          "lines": [
+            101,
+            108
+          ],
+          "symbol": "longitudinal_errors"
+        },
+        {
+          "file": "code/lung_twin/crosscheck.py",
+          "lines": [
+            157,
+            191
+          ],
+          "symbol": "independent_workbook"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E8",
+      "location": "2.8 p9",
+      "statement": "Baseline CT, optional FDG and log SUVpeak to joint observation parameters",
+      "targets": [
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            201,
+            203
+          ],
+          "symbol": "World.forward"
+        },
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            114,
+            129
+          ],
+          "symbol": "Readout.forward"
+        },
+        {
+          "file": "code/lung_twin/folds.py",
+          "lines": [
+            221,
+            272
+          ],
+          "symbol": "assemble"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E9",
+      "location": "2.8 p9",
+      "statement": "Fractional regional pooling with lesion exclusion from lobes",
+      "targets": [
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            72,
+            77
+          ],
+          "symbol": "occupancy"
+        },
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            80,
+            83
+          ],
+          "symbol": "pool"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E10",
+      "location": "2.8 p9",
+      "statement": "Gated residual PET contribution and CT-only path",
+      "targets": [
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            165,
+            199
+          ],
+          "symbol": "World.encode"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E11",
+      "location": "2.8 p10",
+      "statement": "Overlap-weighted star, self-loops, row normalization, message and layer normalization",
+      "targets": [
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            86,
+            99
+          ],
+          "symbol": "graph"
+        },
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            165,
+            199
+          ],
+          "symbol": "World.encode"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E12",
+      "location": "2.8 p10",
+      "statement": "One residual SiLU transition using concatenated local and graph features",
+      "targets": [
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            133,
+            163
+          ],
+          "symbol": "World.__init__"
+        },
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            165,
+            199
+          ],
+          "symbol": "World.encode"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E13",
+      "location": "2.8 p10",
+      "statement": "Lesion volume log ratio and change in bounded log odds of ventilation share",
+      "targets": [
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            17,
+            26
+          ],
+          "symbol": "expansion"
+        },
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            29,
+            43
+          ],
+          "symbol": "measured_state"
+        },
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            46,
+            56
+          ],
+          "symbol": "coordinates"
+        },
+        {
+          "file": "code/lung_twin/respiratory.py",
+          "lines": [
+            112,
+            132
+          ],
+          "symbol": "from_visits"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E14",
+      "location": "2.8 p10",
+      "statement": "Continuous linear drift in weeks with positive decay and signed anatomical coupling",
+      "targets": [
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            66,
+            75
+          ],
+          "symbol": "coupling"
+        },
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            196,
+            206
+          ],
+          "symbol": "Physiology.coefficients"
+        },
+        {
+          "file": "code/lung_twin/respiratory.py",
+          "lines": [
+            41,
+            64
+          ],
+          "symbol": "nearest_airway"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E15",
+      "location": "2.8 p10",
+      "statement": "Exact matrix exponential interval, affine integral and process covariance",
+      "targets": [
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            93,
+            111
+          ],
+          "symbol": "exact_step"
+        },
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            114,
+            116
+          ],
+          "symbol": "advance"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E16",
+      "location": "2.8 p10",
+      "statement": "Measured rows only, Cholesky gain and Joseph covariance",
+      "targets": [
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            119,
+            139
+          ],
+          "symbol": "assimilate"
+        },
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            142,
+            159
+          ],
+          "symbol": "observe"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E17",
+      "location": "2.8 p11",
+      "statement": "Shared eight-dimensional bottleneck, scale floors and bounded residual correlation",
+      "targets": [
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            114,
+            129
+          ],
+          "symbol": "Readout.forward"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E18",
+      "location": "2.8 p11",
+      "statement": "Mean metabolic likelihood plus alpha times conditional mean loss and correlation penalty",
+      "targets": [
+        {
+          "file": "code/lung_twin/objectives.py",
+          "lines": [
+            125,
+            146
+          ],
+          "symbol": "likelihood"
+        },
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            194,
+            221
+          ],
+          "symbol": "StageObjective.forward"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E19",
+      "location": "2.8 p11",
+      "statement": "Conditional moments evaluated on measured gas values only",
+      "targets": [
+        {
+          "file": "code/lung_twin/objectives.py",
+          "lines": [
+            149,
+            155
+          ],
+          "symbol": "conditional_moments"
+        },
+        {
+          "file": "code/lung_twin/development.py",
+          "lines": [
+            113,
+            132
+          ],
+          "symbol": "outcome_metrics"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E20",
+      "location": "2.8 p11",
+      "statement": "Series conductance and baseline relative membrane resistance",
+      "targets": [
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            16,
+            19
+          ],
+          "symbol": "series_conductance"
+        },
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            46,
+            47
+          ],
+          "symbol": "Resistance.ratio"
+        }
+      ]
+    },
+    {
+      "evidence": "T10",
+      "id": "E21",
+      "location": "2.8 pp11–12",
+      "statement": "Exponential stress link, blood crossing, 16 corners, both signs and event thresholds",
+      "targets": [
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            37,
+            40
+          ],
+          "symbol": "Resistance.membrane"
+        },
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            42,
+            44
+          ],
+          "symbol": "Resistance.crossing"
+        },
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            63,
+            67
+          ],
+          "symbol": "StressBox.limits"
+        },
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            131,
+            143
+          ],
+          "symbol": "event_matrix"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E22",
+      "location": "2.9 p12",
+      "statement": "Masked 16-cube targets and modality-averaged absolute reconstruction error",
+      "targets": [
+        {
+          "file": "code/lung_twin/objectives.py",
+          "lines": [
+            36,
+            52
+          ],
+          "symbol": "mask_blocks"
+        },
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            220,
+            224
+          ],
+          "symbol": "masked_scan"
+        },
+        {
+          "file": "code/lung_twin/objectives.py",
+          "lines": [
+            55,
+            70
+          ],
+          "symbol": "reconstruction"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E23",
+      "location": "2.9 p12",
+      "statement": "Within-node bidirectional participant contrast with raw dot products and temperature 0.1",
+      "targets": [
+        {
+          "file": "code/lung_twin/objectives.py",
+          "lines": [
+            73,
+            91
+          ],
+          "symbol": "contrast"
+        },
+        {
+          "file": "code/lung_twin/objectives.py",
+          "lines": [
+            94,
+            112
+          ],
+          "symbol": "spatial"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E24",
+      "location": "2.9 p13",
+      "statement": "Stop-gradient teacher, decay 0.99, registered node cosine loss plus 0.2 spatial objective",
+      "targets": [
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            206,
+            207
+          ],
+          "symbol": "teacher_copy"
+        },
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            211,
+            217
+          ],
+          "symbol": "update_teacher"
+        },
+        {
+          "file": "code/lung_twin/objectives.py",
+          "lines": [
+            115,
+            122
+          ],
+          "symbol": "latent_loss"
+        },
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            194,
+            221
+          ],
+          "symbol": "StageObjective.forward"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E25",
+      "location": "2.10 p14",
+      "statement": "D2 paired MAE contrast, 10000 percentile draws and label control",
+      "targets": [
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            23,
+            37
+          ],
+          "symbol": "h1"
+        },
+        {
+          "file": "code/lung_twin/endpoints.py",
+          "lines": [
+            37,
+            48
+          ],
+          "symbol": "locked_primary"
+        },
+        {
+          "file": "code/lung_twin/courses.py",
+          "lines": [
+            111,
+            116
+          ],
+          "symbol": "percentile"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E26",
+      "location": "2.10 p14",
+      "statement": "Central interval score and coverage",
+      "targets": [
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            40,
+            45
+          ],
+          "symbol": "interval_score"
+        },
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            65,
+            78
+          ],
+          "symbol": "joint_metrics"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E27",
+      "location": "2.10 p14",
+      "statement": "Empirical joint energy score and patient-equal weighting on physical scale",
+      "targets": [
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            48,
+            53
+          ],
+          "symbol": "energy"
+        },
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            81,
+            90
+          ],
+          "symbol": "patient_equal"
+        },
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            59,
+            63
+          ],
+          "symbol": "physical"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "E28",
+      "location": "A.1 p36",
+      "statement": "Minimum residual margin equals the identification width",
+      "targets": [
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            231,
+            236
+          ],
+          "symbol": "game"
+        },
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            58,
+            59
+          ],
+          "symbol": "Margins.bounds"
+        }
+      ]
+    },
+    {
+      "evidence": "S3.3",
+      "id": "E29",
+      "location": "A.2 p37",
+      "statement": "Independent minimax recursion for all states through size 20",
+      "targets": [
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            231,
+            236
+          ],
+          "symbol": "game"
+        },
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            239,
+            245
+          ],
+          "symbol": "exhaustive"
+        }
+      ]
+    },
+    {
+      "evidence": "T7",
+      "id": "E30",
+      "location": "A.3 pp37–38",
+      "statement": "Exact uniform-subset weights, mass check and original denominator",
+      "targets": [
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            177,
+            183
+          ],
+          "symbol": "compositions"
+        },
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            186,
+            197
+          ],
+          "symbol": "uniform_width"
+        },
+        {
+          "file": "code/lung_twin/crosscheck.py",
+          "lines": [
+            194,
+            214
+          ],
+          "symbol": "tail_expectation"
+        }
+      ]
+    },
+    {
+      "evidence": "T1",
+      "id": "T1",
+      "location": "2.7 p8",
+      "statement": "Separate D1 imaging roles, locked D2, C, phase-reviewed CT, tracer and repeat visits",
+      "targets": [
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            180,
+            242
+          ],
+          "symbol": "screen"
+        },
+        {
+          "file": "code/lung_twin/contours.py",
+          "lines": [
+            224,
+            239
+          ],
+          "symbol": "image_audit"
+        },
+        {
+          "file": "code/lung_twin/folds.py",
+          "lines": [
+            167,
+            176
+          ],
+          "symbol": "balanced_folds"
+        },
+        {
+          "file": "code/lung_twin/archive.py",
+          "lines": [
+            89,
+            115
+          ],
+          "symbol": "visits"
+        },
+        {
+          "file": "code/lung_twin/archive.py",
+          "lines": [
+            158,
+            170
+          ],
+          "symbol": "census"
+        },
+        {
+          "file": "code/lung_twin/contours.py",
+          "lines": [
+            177,
+            205
+          ],
+          "symbol": "weekly_pairs"
+        }
+      ]
+    },
+    {
+      "evidence": "protocol",
+      "id": "T2",
+      "location": "2.10 pp14–15",
+      "statement": "Prospective comparisons H1 through H5, acquisition controls and Holm family",
+      "targets": [
+        {
+          "file": "code/lung_twin/endpoints.py",
+          "lines": [
+            150,
+            168
+          ],
+          "symbol": "evaluate"
+        },
+        {
+          "file": "code/lung_twin/endpoints.py",
+          "lines": [
+            142,
+            147
+          ],
+          "symbol": "secondary_family"
+        },
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            160,
+            191
+          ],
+          "symbol": "ventilation_benchmark"
+        },
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            121,
+            134
+          ],
+          "symbol": "repeatability"
+        }
+      ]
+    },
+    {
+      "evidence": "protocol",
+      "id": "T3",
+      "location": "2.10 p16",
+      "statement": "Fourteen perturbation families with individual entries below",
+      "targets": [
+        {
+          "file": "code/lung_twin/comparisons.py",
+          "lines": [
+            300,
+            332
+          ],
+          "symbol": "control_settings"
+        },
+        {
+          "file": "code/lung_twin/longitudinal.py",
+          "lines": [
+            204,
+            239
+          ],
+          "symbol": "weekly_fold"
+        },
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            78,
+            85
+          ],
+          "symbol": "physiological_controls"
+        }
+      ]
+    },
+    {
+      "evidence": "T4",
+      "id": "T4",
+      "location": "3.1 p17",
+      "statement": "Six nested eligibility counts for both partitions",
+      "targets": [
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            180,
+            242
+          ],
+          "symbol": "screen"
+        },
+        {
+          "file": "code/lung_twin/crosscheck.py",
+          "lines": [
+            21,
+            127
+          ],
+          "symbol": "independent_screen"
+        }
+      ]
+    },
+    {
+      "evidence": "T5",
+      "id": "T5",
+      "location": "3.1 p18",
+      "statement": "Availability summaries by demographic group, site count, timing and PET response",
+      "targets": [
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            252,
+            269
+          ],
+          "symbol": "profile"
+        },
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            291,
+            326
+          ],
+          "symbol": "primary"
+        }
+      ]
+    },
+    {
+      "evidence": "T6",
+      "id": "T6",
+      "location": "3.2 p19",
+      "statement": "Sharp counts with stratification, small-site pooling, PET window and external outcomes",
+      "targets": [
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            130,
+            141
+          ],
+          "symbol": "by_stratum"
+        },
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            291,
+            326
+          ],
+          "symbol": "primary"
+        },
+        {
+          "file": "code/lung_twin/courses.py",
+          "lines": [
+            36,
+            70
+          ],
+          "symbol": "surgical"
+        },
+        {
+          "file": "code/lung_twin/courses.py",
+          "lines": [
+            151,
+            207
+          ],
+          "symbol": "radiation"
+        }
+      ]
+    },
+    {
+      "evidence": "T7",
+      "id": "T7",
+      "location": "3.3 p20",
+      "statement": "Targeted maximum, exact random mean and 20 seeded order prefixes",
+      "targets": [
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            200,
+            227
+          ],
+          "symbol": "compare_checks"
+        },
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            186,
+            197
+          ],
+          "symbol": "uniform_width"
+        }
+      ]
+    },
+    {
+      "evidence": "T8",
+      "id": "T8",
+      "location": "3.4 p21",
+      "statement": "Three inclusive response cutoffs by three strict reserve cutoffs",
+      "targets": [
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            160,
+            163
+          ],
+          "symbol": "Candidate.event"
+        },
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            272,
+            288
+          ],
+          "symbol": "sensitivity"
+        }
+      ]
+    },
+    {
+      "evidence": "T9",
+      "id": "T9",
+      "location": "3.5 p21",
+      "statement": "Four leave-one-out errors and three paired contrasts, COPD subset reuses the same fits",
+      "targets": [
+        {
+          "file": "code/lung_twin/courses.py",
+          "lines": [
+            119,
+            126
+          ],
+          "symbol": "compare"
+        },
+        {
+          "file": "code/lung_twin/courses.py",
+          "lines": [
+            111,
+            116
+          ],
+          "symbol": "percentile"
+        },
+        {
+          "file": "code/lung_twin/courses.py",
+          "lines": [
+            151,
+            207
+          ],
+          "symbol": "radiation"
+        }
+      ]
+    },
+    {
+      "evidence": "T10",
+      "id": "T10",
+      "location": "3.5 p22",
+      "statement": "Two-sided share limits and observed trajectory compatibility",
+      "targets": [
+        {
+          "file": "code/lung_twin/courses.py",
+          "lines": [
+            129,
+            148
+          ],
+          "symbol": "compatibility"
+        },
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            63,
+            67
+          ],
+          "symbol": "StressBox.limits"
+        }
+      ]
+    },
+    {
+      "evidence": "T11",
+      "id": "T11",
+      "location": "3.6 p23",
+      "statement": "Manifest series, tumor contours, phases and repeated acquisitions",
+      "targets": [
+        {
+          "file": "code/lung_twin/contours.py",
+          "lines": [
+            224,
+            239
+          ],
+          "symbol": "image_audit"
+        },
+        {
+          "file": "code/lung_twin/contours.py",
+          "lines": [
+            208,
+            221
+          ],
+          "symbol": "audit_structures"
+        },
+        {
+          "file": "code/lung_twin/contours.py",
+          "lines": [
+            64,
+            73
+          ],
+          "symbol": "repeat_days"
+        }
+      ]
+    },
+    {
+      "evidence": "software_checks",
+      "id": "T12",
+      "location": "3.7 p23",
+      "statement": "Module counts, 96-cube tensor checks, gradients, teacher isolation, composition and covariance",
+      "targets": [
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            132,
+            203
+          ],
+          "symbol": "World"
+        },
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            102,
+            129
+          ],
+          "symbol": "Readout"
+        },
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            93,
+            111
+          ],
+          "symbol": "exact_step"
+        },
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            119,
+            139
+          ],
+          "symbol": "assimilate"
+        }
+      ]
+    },
+    {
+      "evidence": "numerical_review.json",
+      "id": "T13",
+      "location": "Appendix B p38",
+      "statement": "A0 registration order, I1 stage and PFT, T1 therapy, Q2 quality, dates and positive uptake",
+      "targets": [
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            100,
+            134
+          ],
+          "symbol": "read_forms"
+        },
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            180,
+            242
+          ],
+          "symbol": "screen"
+        },
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            166,
+            177
+          ],
+          "symbol": "quality"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A1",
+      "location": "T3 row 01",
+      "statement": "Remove C with D1 step matching, or freeze a random encoder",
+      "targets": [
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            312,
+            332
+          ],
+          "symbol": "schedule_rows"
+        },
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            142,
+            167
+          ],
+          "symbol": "curriculum"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A2",
+      "location": "T3 row 02",
+      "statement": "Separate reconstruction-only and contrast-only settings",
+      "targets": [
+        {
+          "file": "code/lung_twin/objectives.py",
+          "lines": [
+            94,
+            112
+          ],
+          "symbol": "spatial"
+        },
+        {
+          "file": "code/lung_twin/development.py",
+          "lines": [
+            80,
+            98
+          ],
+          "symbol": "CrossModal.summary"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A3",
+      "location": "T3 row 03",
+      "statement": "Equal mask counts under uniform and lobe-local priority at 40, 60 or 80 percent",
+      "targets": [
+        {
+          "file": "code/lung_twin/objectives.py",
+          "lines": [
+            36,
+            52
+          ],
+          "symbol": "mask_blocks"
+        },
+        {
+          "file": "code/lung_twin/comparisons.py",
+          "lines": [
+            300,
+            332
+          ],
+          "symbol": "control_settings"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A4",
+      "location": "T3 row 04",
+      "statement": "Identity, rotated lesion-lobe connections and whole-node exclusion",
+      "targets": [
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            86,
+            99
+          ],
+          "symbol": "graph"
+        },
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            114,
+            129
+          ],
+          "symbol": "Readout.forward"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A5",
+      "location": "T3 row 05",
+      "statement": "Remove PET, peak or both and compare fixed box with CT-only segmentation",
+      "targets": [
+        {
+          "file": "code/lung_twin/volumes.py",
+          "lines": [
+            134,
+            161
+          ],
+          "symbol": "localize"
+        },
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            165,
+            199
+          ],
+          "symbol": "World.encode"
+        },
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            114,
+            129
+          ],
+          "symbol": "Readout.forward"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A6",
+      "location": "T3 row 06",
+      "statement": "No future loss with static state and a zero-momentum teacher option",
+      "targets": [
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            77,
+            79
+          ],
+          "symbol": "create_world"
+        },
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            223,
+            228
+          ],
+          "symbol": "StageObjective.update"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A7",
+      "location": "T3 row 07",
+      "statement": "Derange teacher targets within center and baseline metabolic strata",
+      "targets": [
+        {
+          "file": "code/lung_twin/folds.py",
+          "lines": [
+            189,
+            206
+          ],
+          "symbol": "shuffle_future"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A8",
+      "location": "T3 row 08",
+      "statement": "Four alpha values and measured-only permutation preserving missingness",
+      "targets": [
+        {
+          "file": "code/lung_twin/folds.py",
+          "lines": [
+            179,
+            186
+          ],
+          "symbol": "permute_reserve"
+        },
+        {
+          "file": "code/lung_twin/comparisons.py",
+          "lines": [
+            300,
+            332
+          ],
+          "symbol": "control_settings"
+        },
+        {
+          "file": "code/lung_twin/objectives.py",
+          "lines": [
+            125,
+            146
+          ],
+          "symbol": "likelihood"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A9",
+      "location": "T3 row 09",
+      "statement": "Shared correlation, fixed zero or independent bottlenecks",
+      "targets": [
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            103,
+            112
+          ],
+          "symbol": "Readout.__init__"
+        },
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            114,
+            129
+          ],
+          "symbol": "Readout.forward"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A10",
+      "location": "T3 row 10",
+      "statement": "Zero, distance, wrong-airway and reverse-only coupling",
+      "targets": [
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            196,
+            206
+          ],
+          "symbol": "Physiology.coefficients"
+        },
+        {
+          "file": "code/lung_twin/comparisons.py",
+          "lines": [
+            152,
+            161
+          ],
+          "symbol": "wrong_airway"
+        },
+        {
+          "file": "code/lung_twin/longitudinal.py",
+          "lines": [
+            204,
+            239
+          ],
+          "symbol": "weekly_fold"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A11",
+      "location": "T3 row 11",
+      "statement": "Training-fold PCA, global drift, CT removal and phase removal",
+      "targets": [
+        {
+          "file": "code/lung_twin/comparisons.py",
+          "lines": [
+            122,
+            149
+          ],
+          "symbol": "individual_features"
+        },
+        {
+          "file": "code/lung_twin/longitudinal.py",
+          "lines": [
+            108,
+            124
+          ],
+          "symbol": "heldout_person"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A12",
+      "location": "T3 row 12",
+      "statement": "No update, single-component, joint and observation variance multipliers",
+      "targets": [
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            142,
+            159
+          ],
+          "symbol": "observe"
+        },
+        {
+          "file": "code/lung_twin/comparisons.py",
+          "lines": [
+            269,
+            297
+          ],
+          "symbol": "compare_updates"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A13",
+      "location": "T3 row 13",
+      "statement": "Slope, blood and penalty fixed separately, signed slope sensitivity",
+      "targets": [
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            78,
+            85
+          ],
+          "symbol": "physiological_controls"
+        },
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            69,
+            75
+          ],
+          "symbol": "StressBox.directions"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "A14",
+      "location": "T3 row 14",
+      "statement": "Independence, random matching, shared corners and broken trajectory pairs",
+      "targets": [
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            146,
+            168
+          ],
+          "symbol": "fixed_marginals"
+        },
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            171,
+            191
+          ],
+          "symbol": "joint_stress"
+        },
+        {
+          "file": "code/lung_twin/endpoints.py",
+          "lines": [
+            122,
+            139
+          ],
+          "symbol": "coupling_coverage"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "D1",
+      "location": "2.8 p9",
+      "statement": "Calibration and aligned physical grids, HU clipping, participant-fitted log SUV quantiles and spatial scale",
+      "targets": [
+        {
+          "file": "code/lung_twin/acquisition.py",
+          "lines": [
+            231,
+            281
+          ],
+          "symbol": "read_stack"
+        },
+        {
+          "file": "code/lung_twin/acquisition.py",
+          "lines": [
+            346,
+            370
+          ],
+          "symbol": "prepare"
+        },
+        {
+          "file": "code/lung_twin/volumes.py",
+          "lines": [
+            23,
+            71
+          ],
+          "symbol": "Lattice"
+        },
+        {
+          "file": "code/lung_twin/volumes.py",
+          "lines": [
+            211,
+            254
+          ],
+          "symbol": "Processor.read"
+        },
+        {
+          "file": "code/lung_twin/volumes.py",
+          "lines": [
+            170,
+            188
+          ],
+          "symbol": "fit_quantiles"
+        },
+        {
+          "file": "code/lung_twin/acquisition.py",
+          "lines": [
+            157,
+            211
+          ],
+          "symbol": "activity_scale"
+        },
+        {
+          "file": "code/lung_twin/acquisition.py",
+          "lines": [
+            302,
+            343
+          ],
+          "symbol": "restrict_thorax"
+        },
+        {
+          "file": "code/lung_twin/archive_review.py",
+          "lines": [
+            76,
+            108
+          ],
+          "symbol": "verify_alignment"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "D2",
+      "location": "2.8 p9",
+      "statement": "Threshold, connected components, morphology, reviewed lobes or lateral sensitivity, whole-lung restriction",
+      "targets": [
+        {
+          "file": "code/lung_twin/volumes.py",
+          "lines": [
+            74,
+            112
+          ],
+          "symbol": "segment_lung"
+        },
+        {
+          "file": "code/lung_twin/volumes.py",
+          "lines": [
+            115,
+            131
+          ],
+          "symbol": "lateral_partition"
+        },
+        {
+          "file": "code/lung_twin/volumes.py",
+          "lines": [
+            211,
+            254
+          ],
+          "symbol": "Processor.read"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "D3",
+      "location": "2.9 p13",
+      "statement": "One baseline per person, D1 five-fold development, duplicate controls, follow-up teacher only",
+      "targets": [
+        {
+          "file": "code/lung_twin/folds.py",
+          "lines": [
+            87,
+            111
+          ],
+          "symbol": "load_roster"
+        },
+        {
+          "file": "code/lung_twin/folds.py",
+          "lines": [
+            115,
+            133
+          ],
+          "symbol": "Split"
+        },
+        {
+          "file": "code/lung_twin/folds.py",
+          "lines": [
+            221,
+            272
+          ],
+          "symbol": "assemble"
+        },
+        {
+          "file": "code/lung_twin/volumes.py",
+          "lines": [
+            282,
+            297
+          ],
+          "symbol": "uniform_batches"
+        },
+        {
+          "file": "code/lung_twin/folds.py",
+          "lines": [
+            136,
+            164
+          ],
+          "symbol": "fold_indices"
+        },
+        {
+          "file": "code/lung_twin/archive.py",
+          "lines": [
+            244,
+            263
+          ],
+          "symbol": "selected_pairs"
+        },
+        {
+          "file": "code/lung_twin/archive.py",
+          "lines": [
+            266,
+            303
+          ],
+          "symbol": "build_roster"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "P1",
+      "location": "2.9 p13",
+      "statement": "AdamW spatial schedule, warm-up, cosine, temporal clipping, three durations and five head initializations",
+      "targets": [
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            142,
+            167
+          ],
+          "symbol": "curriculum"
+        },
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            131,
+            139
+          ],
+          "symbol": "Phase.lr"
+        },
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            252,
+            270
+          ],
+          "symbol": "Engine.train_batch"
+        },
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            335,
+            379
+          ],
+          "symbol": "run_phase"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "P2",
+      "location": "2.9 p13",
+      "statement": "Frozen feature optimization and epoch boundary recovery",
+      "targets": [
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            170,
+            228
+          ],
+          "symbol": "StageObjective"
+        },
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            272,
+            291
+          ],
+          "symbol": "Engine.store"
+        },
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            293,
+            309
+          ],
+          "symbol": "Engine.restore"
+        }
+      ]
+    },
+    {
+      "evidence": "S3.2",
+      "id": "P3",
+      "location": "2.11 pp15–17",
+      "statement": "Quartiles, exact binomial reference and paired resampling seed",
+      "targets": [
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            245,
+            249
+          ],
+          "symbol": "quartiles"
+        },
+        {
+          "file": "code/lung_twin/pairing.py",
+          "lines": [
+            111,
+            127
+          ],
+          "symbol": "catalogue"
+        },
+        {
+          "file": "code/lung_twin/courses.py",
+          "lines": [
+            111,
+            116
+          ],
+          "symbol": "percentile"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "B1",
+      "location": "2.10 p14",
+      "statement": "M0 median and ridge, M1a fixed ROI Elastic Net and M1b shallow tree",
+      "targets": [
+        {
+          "file": "code/lung_twin/comparisons.py",
+          "lines": [
+            25,
+            48
+          ],
+          "symbol": "texture"
+        },
+        {
+          "file": "code/lung_twin/comparisons.py",
+          "lines": [
+            51,
+            65
+          ],
+          "symbol": "roi_features"
+        },
+        {
+          "file": "code/lung_twin/comparisons.py",
+          "lines": [
+            88,
+            119
+          ],
+          "symbol": "tabular_controls"
+        },
+        {
+          "file": "code/lung_twin/development.py",
+          "lines": [
+            45,
+            64
+          ],
+          "symbol": "comparator_folds"
+        },
+        {
+          "file": "code/lung_twin/archive.py",
+          "lines": [
+            118,
+            155
+          ],
+          "symbol": "clinical_controls"
+        },
+        {
+          "file": "code/lung_twin/archive_review.py",
+          "lines": [
+            25,
+            42
+          ],
+          "symbol": "verify_clinical"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "B2",
+      "location": "2.10 p14",
+      "statement": "M2 single or fused inputs, M3 spatial only, M4 graph removed and M5 alpha zero",
+      "targets": [
+        {
+          "file": "code/lung_twin/comparisons.py",
+          "lines": [
+            300,
+            332
+          ],
+          "symbol": "control_settings"
+        },
+        {
+          "file": "code/lung_twin/training.py",
+          "lines": [
+            77,
+            79
+          ],
+          "symbol": "create_world"
+        },
+        {
+          "file": "code/lung_twin/anatomy.py",
+          "lines": [
+            165,
+            199
+          ],
+          "symbol": "World.encode"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "B3",
+      "location": "2.10 p14",
+      "statement": "A0 last value, A1 gap extrapolation, A2 local linear Kalman and A3 continuous recurrent comparator",
+      "targets": [
+        {
+          "file": "code/lung_twin/longitudinal.py",
+          "lines": [
+            157,
+            167
+          ],
+          "symbol": "baseline_distributions"
+        },
+        {
+          "file": "code/lung_twin/comparisons.py",
+          "lines": [
+            180,
+            201
+          ],
+          "symbol": "local_linear"
+        },
+        {
+          "file": "code/lung_twin/comparisons.py",
+          "lines": [
+            204,
+            258
+          ],
+          "symbol": "ContinuousRecurrent"
+        }
+      ]
+    },
+    {
+      "evidence": "numerical_review.json",
+      "id": "B4",
+      "location": "2.10 p14",
+      "statement": "Y0 baseline, Y1 carry, Y2 direct and Y3 reconstructed DLCO change",
+      "targets": [
+        {
+          "file": "code/lung_twin/courses.py",
+          "lines": [
+            101,
+            108
+          ],
+          "symbol": "longitudinal_errors"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "M1",
+      "location": "2.10 pp14–16",
+      "statement": "Retrieval, effective rank and masked reconstruction",
+      "targets": [
+        {
+          "file": "code/lung_twin/development.py",
+          "lines": [
+            136,
+            176
+          ],
+          "symbol": "validation"
+        },
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            103,
+            109
+          ],
+          "symbol": "retrieval"
+        },
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            112,
+            118
+          ],
+          "symbol": "effective_rank"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "M2",
+      "location": "2.10 pp14–15",
+      "statement": "Variogram, marginal errors, interval and innovation likelihood",
+      "targets": [
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            56,
+            62
+          ],
+          "symbol": "variogram"
+        },
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            65,
+            78
+          ],
+          "symbol": "joint_metrics"
+        },
+        {
+          "file": "code/lung_twin/weekly.py",
+          "lines": [
+            119,
+            139
+          ],
+          "symbol": "assimilate"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "M3",
+      "location": "2.10 pp14–15",
+      "statement": "Ventilation rank, Dice, lobe shares, failure rate, within-person SD and ICC",
+      "targets": [
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            137,
+            157
+          ],
+          "symbol": "reference_scores"
+        },
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            160,
+            191
+          ],
+          "symbol": "ventilation_benchmark"
+        },
+        {
+          "file": "code/lung_twin/scores.py",
+          "lines": [
+            121,
+            134
+          ],
+          "symbol": "repeatability"
+        },
+        {
+          "file": "code/lung_twin/respiratory.py",
+          "lines": [
+            67,
+            72
+          ],
+          "symbol": "density_change"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "M4",
+      "location": "2.10 pp14–15",
+      "statement": "Identification width, full small-permutation coverage, direction and transport gap",
+      "targets": [
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            109,
+            128
+          ],
+          "symbol": "extremum"
+        },
+        {
+          "file": "code/lung_twin/gas.py",
+          "lines": [
+            69,
+            75
+          ],
+          "symbol": "StressBox.directions"
+        },
+        {
+          "file": "code/lung_twin/endpoints.py",
+          "lines": [
+            122,
+            139
+          ],
+          "symbol": "coupling_coverage"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "M5",
+      "location": "4.4 p28",
+      "statement": "Held-out decision criteria and leave-one-participant dominance sensitivity",
+      "targets": [
+        {
+          "file": "code/lung_twin/endpoints.py",
+          "lines": [
+            51,
+            66
+          ],
+          "symbol": "temporal_evidence"
+        },
+        {
+          "file": "code/lung_twin/endpoints.py",
+          "lines": [
+            92,
+            101
+          ],
+          "symbol": "coupling_evidence"
+        },
+        {
+          "file": "code/lung_twin/endpoints.py",
+          "lines": [
+            104,
+            119
+          ],
+          "symbol": "update_evidence"
+        },
+        {
+          "file": "code/lung_twin/endpoints.py",
+          "lines": [
+            142,
+            147
+          ],
+          "symbol": "secondary_family"
+        }
+      ]
+    },
+    {
+      "evidence": "S3.1",
+      "id": "R1",
+      "location": "3.1 pp17–18",
+      "statement": "Calendar origin comparison, quality exclusions and pretreatment details",
+      "targets": [
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            291,
+            326
+          ],
+          "symbol": "primary"
+        },
+        {
+          "file": "code/lung_twin/crosscheck.py",
+          "lines": [
+            21,
+            127
+          ],
+          "symbol": "independent_screen"
+        }
+      ]
+    },
+    {
+      "evidence": "protocol",
+      "id": "R2",
+      "location": "3.8 p24",
+      "statement": "Imaging-scale execution and fitted performance remain pending",
+      "targets": [
+        {
+          "file": "code/lung_twin/verification.py",
+          "lines": [
+            96,
+            146
+          ],
+          "symbol": "report"
+        }
+      ]
+    },
+    {
+      "evidence": "verification_report.json layer_two.clinical_linkage",
+      "id": "D4",
+      "location": "2.1–2.2 and Table 13",
+      "statement": "D1 clinical registration, dated central reads and screened DLCO link to the matched imaging visits. D2 has no development entry.",
+      "targets": [
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            100,
+            134
+          ],
+          "symbol": "read_forms"
+        },
+        {
+          "file": "code/lung_twin/records.py",
+          "lines": [
+            180,
+            242
+          ],
+          "symbol": "screen"
+        },
+        {
+          "file": "code/lung_twin/archive.py",
+          "lines": [
+            73,
+            86
+          ],
+          "symbol": "Visit.entry"
+        },
+        {
+          "file": "code/lung_twin/archive.py",
+          "lines": [
+            89,
+            115
+          ],
+          "symbol": "visits"
+        },
+        {
+          "file": "code/lung_twin/crosscheck.py",
+          "lines": [
+            21,
+            127
+          ],
+          "symbol": "independent_screen"
+        }
+      ]
+    },
+    {
+      "evidence": "verification_report.json layer_two.real_image_batch",
+      "id": "D5",
+      "location": "2.7–2.9 and Table 1",
+      "statement": "C contributes only same-study CT and PET to spatial learning. D1 follow-up and validation scans stay outside the spatial sample. Series selection and alignment review are engineering safeguards.",
+      "targets": [
+        {
+          "file": "code/lung_twin/archive.py",
+          "lines": [
+            214,
+            241
+          ],
+          "symbol": "choose"
+        },
+        {
+          "file": "code/lung_twin/archive.py",
+          "lines": [
+            190,
+            211
+          ],
+          "symbol": "Selection.convert"
+        },
+        {
+          "file": "code/lung_twin/archive.py",
+          "lines": [
+            306,
+            315
+          ],
+          "symbol": "unique_pairs"
+        },
+        {
+          "file": "code/lung_twin/archive.py",
+          "lines": [
+            318,
+            340
+          ],
+          "symbol": "fetch_sample"
+        },
+        {
+          "file": "code/lung_twin/acquisition.py",
+          "lines": [
+            214,
+            228
+          ],
+          "symbol": "check_index"
+        },
+        {
+          "file": "code/lung_twin/archive_review.py",
+          "lines": [
+            111,
+            125
+          ],
+          "symbol": "training_fold"
+        },
+        {
+          "file": "code/lung_twin/archive_review.py",
+          "lines": [
+            128,
+            189
+          ],
+          "symbol": "spatial_update"
+        },
+        {
+          "file": "code/lung_twin/archive_review.py",
+          "lines": [
+            192,
+            223
+          ],
+          "symbol": "verify_pixels"
+        }
+      ]
+    },
+    {
+      "evidence": "Source mapping only",
+      "id": "D6",
+      "location": "2.7–2.8, Tables 1 and 11",
+      "statement": "Paired 4D-Lung CT visits use phase-concordant structure references and indexed time intervals. Explicit review of the gap is an engineering safeguard.",
+      "targets": [
+        {
+          "file": "code/lung_twin/contours.py",
+          "lines": [
+            160,
+            174
+          ],
+          "symbol": "structure_reviews"
+        },
+        {
+          "file": "code/lung_twin/contours.py",
+          "lines": [
+            177,
+            205
+          ],
+          "symbol": "weekly_pairs"
+        },
+        {
+          "file": "code/lung_twin/longitudinal.py",
+          "lines": [
+            55,
+            75
+          ],
+          "symbol": "link_phases"
+        },
+        {
+          "file": "code/lung_twin/longitudinal.py",
+          "lines": [
+            78,
+            86
+          ],
+          "symbol": "indexed_cohort"
+        },
+        {
+          "file": "code/lung_twin/respiratory.py",
+          "lines": [
+            112,
+            132
+          ],
+          "symbol": "from_visits"
+        }
+      ]
+    }
+  ],
+  "key": "E = equation, T = table, A = Table 3 row, D = input, P = protocol, B = comparator, M = metric, R = result. Section and table codes point to agreement.json. The real-image batch checks input calibration and one spatial update. Full protocol fitting is NOT_RUN. The links identify the implementation and the corresponding evidence.The real-image batch checks input calibration and one spatial update. Full protocol fitting is NOT_RUN. The links identify the implementation and the corresponding evidence.",
+  "paper_title_location": "Original manuscript, page 1",
+  "source_sha256": "98e300389f9f84f678bdd0c4b273d4d428702a5158dc5713df15d71d6d6d81bf"
+}

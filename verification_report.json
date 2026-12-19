@@ -1,0 +1,240 @@
+{
+  "layer_one": {
+    "engineering_decisions": "engineering_choices.json",
+    "mapping": {
+      "active_lines": 5325,
+      "claims": 77,
+      "commands": 11,
+      "dataset_locations": 13,
+      "duplicate_bodies": 0,
+      "duplicate_windows": 0,
+      "functions": 316,
+      "modules": 27,
+      "package_lines": 5325,
+      "references": 223,
+      "status": "PASS"
+    },
+    "reported_numbers": {
+      "checked": 392,
+      "discrepancies": [
+        {
+          "difference": -0.0118395780670408,
+          "observed": 0.8281604219329592,
+          "position": "T9[0][7]",
+          "status": "FAIL",
+          "target": "0.84",
+          "tolerance": 0.005
+        },
+        {
+          "difference": 0.01104676691824633,
+          "observed": -0.23895323308175367,
+          "position": "T9[0][13]",
+          "status": "FAIL",
+          "target": "-0.25",
+          "tolerance": 0.005
+        },
+        {
+          "difference": 0.0284249876337814,
+          "observed": -2.9615750123662186,
+          "position": "T9[1][6]",
+          "status": "FAIL",
+          "target": "-2.99",
+          "tolerance": 0.005
+        },
+        {
+          "difference": -0.0060549765519696,
+          "observed": 1.1639450234480304,
+          "position": "T9[1][7]",
+          "status": "FAIL",
+          "target": "1.17",
+          "tolerance": 0.005
+        },
+        {
+          "difference": -0.051396622578257,
+          "observed": -6.671396622578257,
+          "position": "T9[1][9]",
+          "status": "FAIL",
+          "target": "-6.62",
+          "tolerance": 0.005
+        },
+        {
+          "difference": 0.0150453544079477,
+          "observed": 0.4850453544079477,
+          "position": "T9[1][10]",
+          "status": "FAIL",
+          "target": "0.47",
+          "tolerance": 0.005
+        },
+        {
+          "difference": -0.011644157319698,
+          "observed": -1.181644157319698,
+          "position": "T9[1][12]",
+          "status": "FAIL",
+          "target": "-1.17",
+          "tolerance": 0.005
+        },
+        {
+          "difference": 0.00638024700100105,
+          "observed": 0.17638024700100105,
+          "position": "T9[1][13]",
+          "status": "FAIL",
+          "target": "0.17",
+          "tolerance": 0.005
+        },
+        {
+          "difference": 3.0,
+          "observed": 57,
+          "position": "S3.1[0]",
+          "status": "FAIL",
+          "target": "54",
+          "tolerance": 0.0
+        }
+      ],
+      "matched": 383,
+      "status": "FAIL"
+    }
+  },
+  "layer_two": {
+    "clinical_linkage": {
+      "C": {
+        "candidates": 134,
+        "multiple": 0,
+        "no_same_study": 0,
+        "same_study_unique": 134
+      },
+      "D1_clinical_only": {
+        "folds": [
+          {
+            "measured_validation": 12,
+            "training": 86,
+            "validation": 22
+          },
+          {
+            "measured_validation": 11,
+            "training": 87,
+            "validation": 21
+          },
+          {
+            "measured_validation": 12,
+            "training": 86,
+            "validation": 22
+          },
+          {
+            "measured_validation": 11,
+            "training": 87,
+            "validation": 21
+          },
+          {
+            "measured_validation": 11,
+            "training": 86,
+            "validation": 22
+          }
+        ],
+        "participants": 108,
+        "pooled_log_peak_mae": {
+          "M0-median": 0.5235854706302822,
+          "M0-ridge": 0.4864689860689493
+        }
+      },
+      "baseline": {
+        "candidates": 108,
+        "multiple": 101,
+        "no_same_study": 4,
+        "same_study_unique": 3
+      },
+      "future": {
+        "candidates": 105,
+        "multiple": 92,
+        "no_same_study": 3,
+        "same_study_unique": 10
+      },
+      "independently_linked": 108,
+      "status": "PASS"
+    },
+    "independent_checks": {
+      "status": "PASS",
+      "tests": {
+        "all_linear_program": "PASS",
+        "copd_linear_program": "PASS",
+        "partition_denominators": "PASS",
+        "sampling": "PASS",
+        "stratified_support": "PASS",
+        "threshold_cells": "PASS",
+        "timeline": "PASS",
+        "transfer_identity": "PASS"
+      }
+    },
+    "real_image_batch": {
+      "D1_validation_fold_excluded": 0,
+      "coverage": {
+        "C": 2,
+        "D1": 1,
+        "eligible_visits": 347,
+        "future": 0,
+        "registered_future": 0,
+        "selected_visits": 3
+      },
+      "independent_voxel_pairs": 3,
+      "source": {
+        "bytes": 387344110,
+        "files": 1243,
+        "sorted_digest_list_sha256": "732726eed04b29a3bc262263e765a0c1d8cd119e4250f44151ae0ab9fd267c73"
+      },
+      "spatial": {
+        "gradient_norm": 207.46263122558594,
+        "learning_rate": 5.9999999999999995e-05,
+        "objective": 6.482946395874023,
+        "paired_batch": 3,
+        "restored_updates": 1,
+        "shape": [
+          3,
+          1,
+          96,
+          96,
+          96
+        ],
+        "status": "PASS",
+        "updated_encoders": 2
+      },
+      "status": "PASS"
+    },
+    "source_replay": {
+      "source_files": 7,
+      "status": "PASS",
+      "structure_files": 146,
+      "summary_sha256": "5ccc94563367ca9c535cfa5a1a5070d0a45290cc8a23b21aa04f7c4e71d6f755"
+    }
+  },
+  "overall": "PARTIALLY_VERIFIED",
+  "remaining": {
+    "D2_H1": {
+      "reason": "Locked evaluation requires a completed frozen development run",
+      "status": "NOT_RUN"
+    },
+    "H2": {
+      "reason": "No fitted imaging comparisons",
+      "status": "NOT_RUN"
+    },
+    "H3_H4": {
+      "reason": "No reviewed longitudinal registration fields and airway masks",
+      "status": "NOT_RUN"
+    },
+    "H5_population_transport": {
+      "reason": "Finite tests only. No fitted trajectories",
+      "status": "NOT_RUN"
+    },
+    "full_protocol_training": {
+      "reason": "The complete cohort and reviewed localization and registration are unavailable",
+      "status": "NOT_RUN"
+    },
+    "multi_process_and_mixed_precision": {
+      "reason": "Training verification uses one CPU process",
+      "status": "NOT_RUN"
+    },
+    "ventilation_and_repeatability": {
+      "reason": "Acquisition census and metric tests only",
+      "status": "NOT_RUN"
+    }
+  },
+  "scope": "Prior execution on public tables, indexed structures and three CT and PET pairs. Source inventory refreshed after packaging. Full training was outside this run."
+}

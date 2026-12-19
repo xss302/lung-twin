@@ -1,0 +1,52 @@
+reported:
+  grid_mm: 4
+  reference_edge: 96
+  block: 16
+  mask_fraction: 0.60
+  contrast_weight: 0.1
+  temperature: 0.1
+  spatial_epochs: 100
+  spatial_batch: 8
+  spatial_lr: 0.0003
+  spatial_decay: 0.01
+  warmup: 5
+  temporal_epochs: 50
+  temporal_lr: 0.0001
+  spatial_retention: 0.2
+  momentum: 0.99
+  clip_norm: 1.0
+  head_epochs: 100
+  head_lr: 0.001
+  initializations: 5
+  alpha: 0.25
+  folds: 5
+  bootstrap: 10000
+  resample_seed: 20261215
+  check_budgets: [0, 6, 14, 15, 29, 57]
+  order_seeds: [20261215, 20261234]
+  ratio_grid: [0.40, 0.50, 0.60]
+  dlco_grid: [70, 80, 90]
+  share_bounds: [0.0, 0.05, 0.10, 0.20, 1.0]
+archive:
+  ct: [CT_SLICES, CT SLICES, CT FUSION, CT Images, LDCT RECON 450]
+  pet: [TORSO_3D_AC, WB MAC P690, WB MAC P600, 3D-RAMLA, PET_BODY_CTAC, WB 3D MAC]
+  cone: Trilogy Cone Beam CT
+engineering:
+  seed: 7421
+  temporal_batch: 8
+  head_batch: 8
+  later_decay: 0.01
+  pet_quantiles: [0.005, 0.995]
+  thoracic_margin_mm: 16.0
+  mixed_precision: false
+  mask_placement: uniform
+  fusion: gated
+  graph: anatomy
+  localization: read
+  supervision: paired
+  dependence: shared
+  future: registered
+  include_c: true
+  include_suv: true
+  reconstruct: true
+  initialize_only: false

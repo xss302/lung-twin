@@ -1,0 +1,19 @@
+Rights and sources
+
+No software license grant was supplied for this study. Rights to external
+works, data and software remain with their respective rights holders.
+The analysis uses aggregate public results, field conventions and settings
+from the lung-pairing release identified in study_scope.json. The release
+states that no software license grant has been supplied. No third-party
+implementation files, images, raw records or original workbooks are bundled.
+
+The Cancer Imaging Archive provides ACRIN 6668, NSCLC Radiogenomics and
+4D Lung Imaging of NSCLC Patients under CC BY 3.0, and CT versus PET
+Ventilation Imaging under CC BY 4.0. The two source workbooks are available
+under attribution terms from PLOS ONE and Figshare. See source_register.json
+for work identifiers, versions, source credits and licenses. Retain the
+required attribution from each source when redistributing the data.
+NCI Imaging Data Commons provides the clinical exports and imaging index.
+The summary tables reflect filtering, joins, stratification, uncertainty
+calculations and longitudinal analyses. Dependencies retain their original
+copyright and license notices.

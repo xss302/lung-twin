@@ -1,0 +1,6 @@
+name: lung-twin
+dependencies:
+  - python=3.14.0
+  - pip
+  - pip:
+      - -r requirements.txt

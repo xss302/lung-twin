@@ -1,0 +1,10 @@
+**
+!code
+!code/lung_twin
+!code/lung_twin/*.py
+!code/requirements.txt
+!code/pyproject.toml
+!code/thorax.yaml
+!source_register.json
+!dataset_urls.txt
+!code/published.json

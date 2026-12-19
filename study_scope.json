@@ -1,0 +1,19 @@
+{
+  "compute": "COMPUTE_NOT_REPORTED, sections 2.9 and 3.8. No valid upper bound for runtime, VRAM or disk without extents and hardware. For a reference pair, 2 × 96³ × 4 bytes × 8 = 54 MiB per input batch. FP32 weights, gradients and two Adam moments occupy 510017 × 16 bytes excluding workspaces and teacher. Expanded grids can be larger.",
+  "domain": "Joint event identification, longitudinal pulmonary gas transfer and multimodal thoracic imaging. Sections 2.1–2.10, HIGH",
+  "extra_signals": "No tokenization, algorithm boxes, separate supplement experiments or published weights. De-identified records. Avoid publishing local strata and individual rows per section 4.2. See section 3.8 for pending imaging work.",
+  "framework": "PyTorch, section 3.7 and ref. 63, HIGH. Version is an engineering choice.",
+  "official_analysis": {
+    "revision": "ab6ffab82603e1d58e3067aed231b75e9a84a92f",
+    "source": "lung-pairing, Data Availability p.29 lines 701–706",
+    "use": "Field and screening conventions, limits.yaml, inputs, aggregate cross-check. No reference/model_blocks.py in this revision. No external source files included."
+  },
+  "package": "lung_twin",
+  "paper_title_location": "Original manuscript, page 1",
+  "primary_datasets": "Sections 2.1, 2.7, Appendix B and pp.28–29, HIGH. Six independent source entries in source_register.json. The 4D subsets overlap.",
+  "source_sha256": "98e300389f9f84f678bdd0c4b273d4d428702a5158dc5713df15d71d6d6d81bf",
+  "supplement": "Appendices A and B pp.36–38 included. No matching sibling supplement. The adjacent TeX file has a different title. HIGH",
+  "title_source": "p.1 lines 1–3, HIGH",
+  "training": "Section 2.9 pp.12–13 and section 2.10 pp.14–16, HIGH. Explicit and engineering settings are separated in the study configuration.",
+  "venue": "Unspecified, p.1, LOW. No journal assumed."
+}

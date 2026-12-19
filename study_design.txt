@@ -1,0 +1,17 @@
+Study design
+============
+Keep case linkage inside one source and one partition. Preserve A0 order. Test
+record counts and sensitivity rows against public aggregates. Independently
+enumerate small tables, solve the checking game and compare finite bounds.
+Recalculate the workbook endpoints and stress envelope from source values.
+Use a separate series audit for structure geometry and acquisition roles.
+
+Under code/lung_twin, records and contours supply measurement audits, pairing
+and gas supply the identified sets and longitudinal benchmarks, volumes and
+folds prepare image inputs, and archive links indexed visits to the forms.
+Anatomy and objectives specify the neural system. Weekly and comparisons
+evaluate dynamics. Training controls optimization.
+The archive_review module cross-checks raw sample alignment, model updates
+and recovery.
+Dependencies are pinned in code/requirements.txt. claim_to_code.json links
+the equations, tables and controls to their implementation and evidence.

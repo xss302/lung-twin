@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: thoracic-source
+        name: Lint the study package
+        entry: ruff check --no-cache --config code/pyproject.toml code
+        language: system
+        pass_filenames: false

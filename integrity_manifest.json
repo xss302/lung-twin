@@ -1,0 +1,214 @@
+{
+  "counts": {
+    "active_lines": 5325,
+    "claims": 77,
+    "commands": 11,
+    "dataset_locations": 13,
+    "duplicate_bodies": 0,
+    "duplicate_windows": 0,
+    "functions": 316,
+    "modules": 27,
+    "package_lines": 5325,
+    "references": 223
+  },
+  "files": {
+    ".dockerignore": {
+      "bytes": 169,
+      "sha256": "00837630556bae471e9c8ec8ace6edab07caabc105a975c9d30983be86e8b0a5"
+    },
+    ".gitignore": {
+      "bytes": 79,
+      "sha256": "203163dd1c3997fb1c1aade21411716b199a8ac4d9844824a308edb8294168bc"
+    },
+    ".pre-commit-config.yaml": {
+      "bytes": 225,
+      "sha256": "b07398d4e1576f4225eb515c9f2c7e88893720e0acca2a8a9480f4e001604554"
+    },
+    "LICENSE": {
+      "bytes": 1150,
+      "sha256": "88e7669ad0825012a0b7693bad2d2f3eca7f2a8b7459aa0e13a42f41eddd26cf"
+    },
+    "README.md": {
+      "bytes": 4099,
+      "sha256": "3980b5155695718d85ed268cfcbcdcf3807578b7fd4f596cbd3454f4ab5f1f11"
+    },
+    "agreement.json": {
+      "bytes": 3639,
+      "sha256": "4228cebe25288b08f71ffc50b18c3919be839311eab87c7ea92fb8fd33d70908"
+    },
+    "claim_to_code.json": {
+      "bytes": 55897,
+      "sha256": "1a8e68329dc695e8611e9ab49b8df58c0edf82b9c012e693f5cbc67ffd16fb5f"
+    },
+    "code/Dockerfile": {
+      "bytes": 228,
+      "sha256": "67dd16fbd79d08300a6d33b0d9d32f50530a0e0889ef2b5637bed27857cb6434"
+    },
+    "code/environment.yml": {
+      "bytes": 93,
+      "sha256": "bff449c2e5de9b22363b6b2d16580cd84cd4313a5baccea479754358c4d7607f"
+    },
+    "code/lung_twin/__init__.py": {
+      "bytes": 119,
+      "sha256": "fe3a385c4a581ee7bbd0178dec2fbc7f888a65a098b0221a1966e2af33c2b185"
+    },
+    "code/lung_twin/acquisition.py": {
+      "bytes": 16856,
+      "sha256": "99a53c2aa361e40b1830793a9528ae7191966f9688c2d9e02c2756fa83d99bf1"
+    },
+    "code/lung_twin/anatomy.py": {
+      "bytes": 8903,
+      "sha256": "f39e323604806b778a276d931028731b7c9a6ddfb3a76df51f1cf6fa114bb185"
+    },
+    "code/lung_twin/archive.py": {
+      "bytes": 15777,
+      "sha256": "d60460b541d717ac6a097944150afe972925be636c3489bcca43f88340fc356f"
+    },
+    "code/lung_twin/archive_review.py": {
+      "bytes": 9102,
+      "sha256": "ac2f75b169bdffea62646967e61bd131d576af3d1110d12554139e31d4b697fb"
+    },
+    "code/lung_twin/audit.py": {
+      "bytes": 1314,
+      "sha256": "b908fdfc86d81c3a2502d2d6f5803e0a137e10b35cee9ba687d0748d3c67b0c6"
+    },
+    "code/lung_twin/comparisons.py": {
+      "bytes": 13565,
+      "sha256": "58002ad069e60668610ef25ab778a01f3d2dd198b44aec3463e6283f8203b334"
+    },
+    "code/lung_twin/contours.py": {
+      "bytes": 8738,
+      "sha256": "b7535e67d2f97dba2d1bfa4d36b211a8309152181585f6c1783e5b159f0daa7d"
+    },
+    "code/lung_twin/courses.py": {
+      "bytes": 8072,
+      "sha256": "ce4d61a029c8b1b4c915ac2273ece584b85af681e1a51adfec31fa90fd53ae39"
+    },
+    "code/lung_twin/crosscheck.py": {
+      "bytes": 11336,
+      "sha256": "a8009942b33760cbac7254f0d8644575a85af8a22f7894fbf574ec2c7f3884da"
+    },
+    "code/lung_twin/development.py": {
+      "bytes": 7305,
+      "sha256": "91f9f848c158df22cab75a1befcdb14ad117ca9ab4583a5158d5e7e71bd28c35"
+    },
+    "code/lung_twin/endpoints.py": {
+      "bytes": 7369,
+      "sha256": "b81ef735dbade63041a5ecc3c667704b72ae6070f224087bdbda05c114c40eef"
+    },
+    "code/lung_twin/folds.py": {
+      "bytes": 10238,
+      "sha256": "f3907ca104ee006551e1a94afdd8ba6c2d0f324027370bb01d1b35b85b9d09cd"
+    },
+    "code/lung_twin/gas.py": {
+      "bytes": 6618,
+      "sha256": "09e91824e4ddcdcc64896e8b4a3717b39536fb17ba76705ad69cb377941ce533"
+    },
+    "code/lung_twin/integrity.py": {
+      "bytes": 9959,
+      "sha256": "49822b0b831a07b02f415caf2b97bdf0f1e5e349c08415e182b69930cfc5af5c"
+    },
+    "code/lung_twin/longitudinal.py": {
+      "bytes": 11426,
+      "sha256": "36dcba5febd16343915027e1476b05cbcf8b1cc8f0c119fb7a76e1c4e939ca05"
+    },
+    "code/lung_twin/objectives.py": {
+      "bytes": 6324,
+      "sha256": "f01d3012048995f5661b9952c9c6e3c1000133c88f6d831bf46ef151e686fd25"
+    },
+    "code/lung_twin/pairing.py": {
+      "bytes": 8565,
+      "sha256": "f52342936d271e1e030dc08c389d62c5c9f7d3e5442069a49ff1360f1937e9d1"
+    },
+    "code/lung_twin/reconciliation.py": {
+      "bytes": 7570,
+      "sha256": "46c6c22e1130db24e9ed1f4da52f840f955774ac1de2af0d5a276d7376c6d6af"
+    },
+    "code/lung_twin/records.py": {
+      "bytes": 11969,
+      "sha256": "c71fe9c2e5bbee837e3604c15d5b156d827d3a547a930f5d4bd3949aa66579df"
+    },
+    "code/lung_twin/respiratory.py": {
+      "bytes": 5533,
+      "sha256": "913cb35901bb3c46314745d63f3eae648af73eb17287f3f64547e9fb0223c59b"
+    },
+    "code/lung_twin/scores.py": {
+      "bytes": 6982,
+      "sha256": "a0f8155eaa3a1c9f7678d89fe99171453d9c3ab88815fc2fa261e0dc3dee530f"
+    },
+    "code/lung_twin/sources.py": {
+      "bytes": 6328,
+      "sha256": "30ad951b14168b4ff55e2b3adaab6c2df70e08fdd77dce68acd7a9505d512ede"
+    },
+    "code/lung_twin/training.py": {
+      "bytes": 16142,
+      "sha256": "d80659287c2d79a9ce666c30ffaf6235e5687cf827551c280c3268cb2f1f3cf3"
+    },
+    "code/lung_twin/verification.py": {
+      "bytes": 5904,
+      "sha256": "006ae35ca7d5ebfe326579229b24b742a281a65b9aea17ac589fa8edd1cea8aa"
+    },
+    "code/lung_twin/volumes.py": {
+      "bytes": 11559,
+      "sha256": "c768f728d538b255797a463182f886c82e4b67c734ac06648d4995e57ab7d92a"
+    },
+    "code/lung_twin/weekly.py": {
+      "bytes": 9842,
+      "sha256": "970284afa4ce07bee3a93d218729fc3058da412596526f9bfcabd6dc530b5b78"
+    },
+    "code/published.json": {
+      "bytes": 1906,
+      "sha256": "6617a413153fdf0d5397107441f03fa7154b4d957a786ff7b317f0e10d4f2a2e"
+    },
+    "code/pyproject.toml": {
+      "bytes": 534,
+      "sha256": "06441c4f32c35b7e08abd6c43c9aa486f5879edee4e05022785be5deba2eb48c"
+    },
+    "code/quality.txt": {
+      "bytes": 53,
+      "sha256": "47394951e6307db47499a202b59b90271588cce8e4b9bdf1067647bfa8e42cfe"
+    },
+    "code/requirements.txt": {
+      "bytes": 146,
+      "sha256": "01693825ba2990442729af98e31b924870e150e9631ddfa99410cfa7af1f5a59"
+    },
+    "code/thorax.yaml": {
+      "bytes": 1207,
+      "sha256": "3b0add2c4618f11923f74b89f6da951e193213ca58bee614a395e98f6f6ddacb"
+    },
+    "dataset_urls.txt": {
+      "bytes": 1074,
+      "sha256": "b69ff384395a36ec5666aa5d59b77a93c65d9903e77dd6530d368c4ed02047d3"
+    },
+    "engineering_choices.json": {
+      "bytes": 10077,
+      "sha256": "8ae3fe79acc8fc97977763f2197a8d286dc41147191354ce4c33452822793dc4"
+    },
+    "numerical_review.json": {
+      "bytes": 1966,
+      "sha256": "54b4a6bd946c35b0519d0c69b5e07884affee8990f9fdaa3f5c57607a0e0b8ed"
+    },
+    "observations.json": {
+      "bytes": 21733,
+      "sha256": "5ccc94563367ca9c535cfa5a1a5070d0a45290cc8a23b21aa04f7c4e71d6f755"
+    },
+    "source_register.json": {
+      "bytes": 5172,
+      "sha256": "6865899e8a84bc27477d8f3f4d5da7b7f50431900e5b69bd12362ad00aa804b7"
+    },
+    "study_design.txt": {
+      "bytes": 996,
+      "sha256": "cf6aaef68e8903d08be3c48f161d2e8cd79fe03373c1156161bc2c2cef0503d2"
+    },
+    "study_scope.json": {
+      "bytes": 1872,
+      "sha256": "8ac575274a1dfad867a4086daab9ec2333a62a07f8f10a54157b82dcfd0a4e10"
+    },
+    "verification_report.json": {
+      "bytes": 6458,
+      "sha256": "420f6566e217cdfee8d74f5bc40844a3da720f755ac882b28004a90d89b731bb"
+    }
+  },
+  "line_rule": "Python source rows containing a name, number or literal with alphanumeric content. Excludes blank, punctuation-only and comment lines.",
+  "scope": "Every distributed file except this inventory. Hash each file as bytes."
+}

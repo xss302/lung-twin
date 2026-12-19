@@ -1,0 +1,189 @@
+{
+  "collections": [
+    {
+      "clinical": "NCI IDC v25 clinical Parquet, lines 7–10",
+      "credit": "TCIA • ACRIN 6668 Trial NSCLC-FDG-PET",
+      "doi": "10.7937/tcia.2019.30ilqfcl",
+      "line": 1,
+      "rights": "CC BY 3.0",
+      "version": "2"
+    },
+    {
+      "credit": "TCIA • NSCLC Radiogenomics",
+      "doi": "10.7937/K9/TCIA.2017.7hs46erv",
+      "line": 2,
+      "rights": "CC BY 3.0",
+      "version": "4"
+    },
+    {
+      "credit": "TCIA • 4D Lung Imaging of NSCLC Patients",
+      "doi": "10.7937/K9/TCIA.2016.ELN8YGLE",
+      "line": 3,
+      "rights": "CC BY 3.0",
+      "version": "2"
+    },
+    {
+      "credit": "TCIA • CT versus PET ventilation imaging",
+      "doi": "10.7937/3ppx-7s22",
+      "line": 4,
+      "rights": "CC BY 4.0",
+      "version": "1"
+    },
+    {
+      "credit": "PLOS ONE 17(12), e0278707, longitudinal radiotherapy measurements",
+      "doi": "10.1371/journal.pone.0278707.s001",
+      "line": 5,
+      "rights": "CC BY",
+      "version": "S1"
+    },
+    {
+      "credit": "Figshare • Surgical treatment for lung cancer in patients with airway obstruction",
+      "doi": "10.6084/m9.figshare.27876522.v1",
+      "line": 6,
+      "metadata_line": 11,
+      "rights": "CC BY 4.0",
+      "version": "1"
+    },
+    {
+      "credit": "NCI Imaging Data Commons, idc-index-data",
+      "version": "25.1.1",
+      "rights": "Underlying source collection terms"
+    }
+  ],
+  "tables": {
+    "A0.parquet": {
+      "file": {
+        "bytes": 20276,
+        "sha256": "315dd4280e1277eaffa1502e139592fe433557b0806c6600c9c9586344eda6c9"
+      },
+      "url_line": 7
+    },
+    "I1.parquet": {
+      "file": {
+        "bytes": 48119,
+        "sha256": "873b0f803aa18c859afb68afb4fac80b69bcc73ac2d005c6c17428878ad2cb22"
+      },
+      "url_line": 8
+    },
+    "Q2.parquet": {
+      "file": {
+        "bytes": 59283,
+        "sha256": "7feff3015a1e1ad39d243d00a43aef52e6c52957c67847f124ae718aefb8d6f4"
+      },
+      "url_line": 10
+    },
+    "T1.parquet": {
+      "file": {
+        "bytes": 24304,
+        "sha256": "b3efffdd311bcbf5a044adcb94bbc2e1d920f85386085e613c1143d7449c6e4a"
+      },
+      "url_line": 9
+    },
+    "s1.xlsx": {
+      "file": {
+        "bytes": 30048,
+        "sha256": "2017f96be05c72c768281bb185b8203133659947060523c3b4f81c55277a480e"
+      },
+      "url_line": 5
+    },
+    "series.parquet": {
+      "file": {
+        "bytes": 74095439,
+        "sha256": "de495d7ee3fe167e9bb802337553f3542415bdf8e617719da9261ea4aa32c59b"
+      }
+    },
+    "surgery.xlsx": {
+      "file": {
+        "bytes": 66231,
+        "sha256": "5b64dc03ff326debb6bf157fbc52ea3889093aadd3df36607843b4fb285e375e"
+      },
+      "url_line": 6
+    }
+  },
+  "structure_set": {
+    "files": {
+      "bytes": 36749126,
+      "files": 146,
+      "sorted_digest_list_sha256": "0ab7ea269cd7acbbfeb771cf1dee9cdbc02b0428bbefdfa5cc1ac34378fb59df"
+    },
+    "source": "NCI Imaging Data Commons public object store, file set selected from 4D-Lung using series index 25.1.1",
+    "line": 12
+  },
+  "access_evidence": [
+    {
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "PASS",
+      "method": "Read the four TCIA collection pages through a web reader. Matched titles, DOIs, versions and licenses. Direct command-line TLS access to these pages failed in this run. Clinical acquisition uses the checked IDC exports."
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "status": "PASS",
+      "method": "Downloaded the two XLSX objects, matched release hashes, opened their worksheets and evaluated selection fields."
+    },
+    {
+      "lines": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "status": "PASS",
+      "method": "Downloaded the four IDC Parquet forms, matched digests, validated schema, case keys and source batches."
+    },
+    {
+      "lines": [
+        11
+      ],
+      "status": "PASS",
+      "method": "Read the Figshare version record. Matched the surgical DOI and file object."
+    },
+    {
+      "lines": [
+        12
+      ],
+      "status": "PASS",
+      "method": "Read the public IDC bucket listing and resolved selected series using the prefix query. Verified 146 DICOM object checksums and the sorted release digest."
+    },
+    {
+      "lines": [
+        12,
+        13
+      ],
+      "status": "PASS",
+      "method": "Verified public bucket listings and per-object byte counts and ETags for six indexed CT and PET series from ACRIN and NSCLC Radiogenomics."
+    }
+  ],
+  "spatial_sample": {
+    "series_groups": [
+      {
+        "role": "baseline",
+        "line": 13,
+        "ranks": [
+          2
+        ]
+      },
+      {
+        "role": "C",
+        "line": 12,
+        "ranks": [
+          1,
+          2
+        ]
+      }
+    ],
+    "selection": "Engineering subset for pipeline testing. Sort one same-study option per visit by combined instance count then CT series UID. One-based ranks exclude the first D1 pair with distinct spatial references.",
+    "files": {
+      "files": 1243,
+      "bytes": 387344110,
+      "sorted_digest_list_sha256": "732726eed04b29a3bc262263e765a0c1d8cd119e4250f44151ae0ab9fd267c73"
+    }
+  }
+}

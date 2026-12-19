@@ -1,0 +1,31 @@
+[project]
+name = "lung-twin"
+version = "1.0.0"
+requires-python = ">=3.12"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools]
+packages = ["lung_twin"]
+
+[tool.black]
+target-version = ["py314"]
+line-length = 100
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.mypy]
+strict = true
+python_version = "3.14"
+
+[[tool.mypy.overrides]]
+module = ["scipy.*","openpyxl.*","sklearn.*"]
+ignore_missing_imports = true
